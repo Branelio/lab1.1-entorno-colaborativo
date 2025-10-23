@@ -1,0 +1,7 @@
+# CODEOWNERS file
+# Añade aquí los owners que deben revisar cambios en las rutas indicadas
+
+# Formato:  <ruta>  @github-username
+
+# Ejemplo: todo el repo
+* @integrante-1 @integrante-2
