@@ -1,29 +1,10 @@
-# Lab 1.1 - Entorno colaborativo
+# 💻 Proyecto de Ejemplo con GitHub
 
-Breve descripción: Este repositorio contiene los archivos iniciales para la actividad de laboratorio sobre el entorno colaborativo (control de versiones y trabajo en ramas).
+## 👥 Integrantes
+- **Danilo Hernández**  
+- **Brandon Sangoluisa**  
+- **Alejandro Tonato**
 
-Contenido inicial:
-
-- Título del proyecto
-- Descripción corta
-- Estructura básica de carpetas
-
-Instrucciones rápidas:
-
-1. Clonar el repositorio:
-
-   git clone <url-del-repositorio>
-
-2. Crear una rama para desarrollo:
-
-   git checkout -b feature/mi-rama
-
-3. Hacer cambios, commitear y push:
-
-   git add .
-   git commit -m "Descripción del cambio"
-   git push -u origin feature/mi-rama
-
-4. Abrir un Pull Request/Merge Request en la plataforma remota para integrar los cambios a `main`.
-
-Contacto: Nombre del equipo / Integrantes (añadir aquí)
+## 📘 Descripción del proyecto
+Este es un trabajo colaborativo que sirve como ejemplo práctico del uso de **Git y GitHub** para el control de versiones y trabajo en equipo.  
+El propósito es aprender a utilizar las herramientas básicas de Git para clonar, modificar, subir y fusionar cambios en un repositorio remoto.
